@@ -1,0 +1,11 @@
+com\renoxa\model\ChatRoom.class
+com\renoxa\model\ChatRoom$RoomType.class
+com\renoxa\RenoxaChatApplication.class
+com\renoxa\model\Message$MessageBuilder.class
+com\renoxa\model\User$UserStatus.class
+com\renoxa\model\ChatRoom$ChatRoomBuilder.class
+com\renoxa\model\User$UserBuilder.class
+com\renoxa\model\Message$MessageType.class
+com\renoxa\model\Message.class
+com\renoxa\security\JwtUtil.class
+com\renoxa\model\User.class
